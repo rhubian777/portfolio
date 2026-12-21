@@ -904,13 +904,13 @@ footer .foot-note {
 }
 
 @media (min-width: 761px) {
-  .showcase-row.landscape .showcase-card.reveal {
+  .showcase-row.portrait .showcase-card.reveal {
     transition:
       opacity 0.55s ease,
       transform 0.55s ease,
       width 0.35s ease;
   }
-  .showcase-row.landscape .showcase-card.is-playing {
-    width: min(880px, 92vw);
+  .showcase-row.portrait .showcase-card.is-playing {
+    width: min(360px, 45vh);
   }
 }
