@@ -903,14 +903,41 @@ footer .foot-note {
   background: var(--red);
 }
 
+/* ---------- video card sizes and zoom ---------- */
+
+.showcase-row.portrait .showcase-card {
+  width: min(300px, 80vw);
+}
+
 @media (min-width: 761px) {
-  .showcase-row.portrait .showcase-card.reveal {
+  .showcase-row .showcase-card.reveal {
     transition:
       opacity 0.55s ease,
-      transform 0.55s ease,
+      transform 0.35s ease,
       width 0.35s ease;
   }
+  .showcase-row .showcase-card.reveal.in:hover {
+    transform: scale(1.04);
+  }
+  .showcase-row.portrait .showcase-card.reveal.is-playing {
+    width: min(460px, 48vh, 92vw);
+    transform: none;
+  }
+  .showcase-row.landscape .showcase-card.reveal.is-playing {
+    width: min(880px, 92vw);
+    transform: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .showcase-row.portrait .showcase-card {
+    flex: 0 0 auto;
+    width: 72vw;
+  }
+  .showcase-row.portrait .showcase-card:only-child {
+    margin: 0 auto;
+  }
   .showcase-row.portrait .showcase-card.is-playing {
-    width: min(360px, 45vh);
+    width: min(88vw, 48vh);
   }
 }
